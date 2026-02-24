@@ -1,0 +1,44 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.app-header {
+  text-align: center;
+  padding: 40px 20px 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.app-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  color: #c0395a;
+  text-shadow: 2px 3px 0px rgba(192, 57, 90, 0.15);
+  letter-spacing: 1px;
+}
+
+.app-subtitle {
+  font-family: 'Nunito', sans-serif;
+  font-size: 1.1rem;
+  color: #e05c7a;
+  margin-top: 8px;
+  letter-spacing: 2px;
+}
+
+.app-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.app-loading {
+  text-align: center;
+  padding: 60px 20px;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.5rem;
+  color: #e05c7a;
+}

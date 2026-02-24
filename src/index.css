@@ -1,0 +1,19 @@
+:root {
+  --rose: #c0395a;
+  --rose-light: #e05c7a;
+  --pink: #f8c8d4;
+  --cream: #fff8f9;
+  --gold: #d4a853;
+  --shadow: rgba(192, 57, 90, 0.15);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--cream);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root { position: relative; min-height: 100vh; }
